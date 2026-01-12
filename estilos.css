@@ -1,0 +1,88 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #f2f2f2;
+    margin: 30px;
+    color: #333;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #003366;
+}
+
+h2 {
+    color: #444;
+    margin-top: 25px;
+}
+
+/* Parágrafos */
+p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Linha horizontal verde */
+.linha-verde {
+    border: none;
+    height: 3px;
+    background-color: green;
+    margin: 20px 0;
+}
+
+/* Lista */
+ul {
+    margin-left: 40px;
+}
+
+/* Link */
+a {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Texto centrado */
+.texto-centrado {
+    text-align: center;
+}
+
+/* Imagem com transparência */
+.imagem {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.imagem img {
+    width: 300px;
+    opacity: 0.7; /* transparência */
+    border-radius: 8px;
+}
+
+/* Tabela */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: #add8e6; /* azul claro */
+    font-weight: bold;
+}
+
+/* Parágrafo final */
+.final {
+    margin-top: 30px;
+    font-style: italic;
+    text-align: justify;
+}
